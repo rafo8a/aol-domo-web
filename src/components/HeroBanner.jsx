@@ -45,9 +45,24 @@ export default function HeroBanner() {
         
         {/* Title Header */}
         <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-900/80 border border-forest-600/40 text-forest-200 text-xs font-semibold tracking-widest uppercase mb-3 sm:mb-4 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-900/80 border border-forest-600/40 text-forest-200 text-xs font-semibold tracking-widest uppercase mb-4 sm:mb-6 shadow-sm">
             <span className="w-2 h-2 rounded-full bg-amberGold animate-pulse" />
             <span>Matriz Corporativa & Bioconstrucción</span>
+          </div>
+
+          {/* Central Corporate Emblem */}
+          <div className="flex justify-center mb-5 sm:mb-6">
+            <div className="relative group">
+              <div className="absolute -inset-2 bg-gradient-to-r from-amberGold/30 via-forest-500/30 to-amberGold/30 rounded-full blur-lg opacity-75 group-hover:opacity-100 transition duration-500" />
+              <div className="relative w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-full p-1 bg-gradient-to-br from-amberGold/60 via-forest-600/40 to-white/10 shadow-2xl shadow-black border border-white/10 overflow-hidden bg-obsidian-950 flex items-center justify-center">
+                <img 
+                  src="/assets/circle_aol_emblem.webp" 
+                  alt="AOL-DOMO Logo Oficial" 
+                  className="w-full h-full object-contain rounded-full transition-transform duration-500 group-hover:scale-105"
+                  loading="eager"
+                />
+              </div>
+            </div>
           </div>
           
           <h1 className="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-tight">
