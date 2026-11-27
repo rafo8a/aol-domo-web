@@ -45,16 +45,12 @@ export default function HeroBanner() {
         
         {/* Title Header */}
         <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-900/80 border border-forest-600/40 text-forest-200 text-xs font-semibold tracking-widest uppercase mb-4 sm:mb-6 shadow-sm">
-            <span className="w-2 h-2 rounded-full bg-amberGold animate-pulse" />
-            <span>Matriz Corporativa & Bioconstrucción</span>
-          </div>
 
           {/* Central Corporate Emblem */}
           <div className="flex justify-center mb-5 sm:mb-6">
             <div className="relative group">
-              <div className="absolute -inset-2 bg-gradient-to-r from-amberGold/30 via-forest-500/30 to-amberGold/30 rounded-full blur-lg opacity-75 group-hover:opacity-100 transition duration-500" />
-              <div className="relative w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-full p-1 bg-gradient-to-br from-amberGold/60 via-forest-600/40 to-white/10 shadow-2xl shadow-black border border-white/10 overflow-hidden bg-obsidian-950 flex items-center justify-center">
+              <div className="absolute -inset-2 bg-gradient-to-r from-amberGold/30 via-forest-500/30 to-amberGold/30 rounded-full blur-xl opacity-80 group-hover:opacity-100 transition duration-500" />
+              <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full p-1 bg-gradient-to-br from-amberGold/70 via-forest-600/50 to-white/10 shadow-2xl shadow-black border border-white/15 overflow-hidden bg-obsidian-950 flex items-center justify-center">
                 <img 
                   src="/assets/circle_aol_emblem.webp" 
                   alt="AOL-DOMO Logo Oficial" 
@@ -65,18 +61,43 @@ export default function HeroBanner() {
             </div>
           </div>
           
-          <h1 className="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-tight">
+          <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-none mb-4 sm:mb-5">
             AOL-DOMO
-            <span className="block text-lg sm:text-2xl lg:text-3xl font-medium text-slate-200 font-sans mt-2">
-              Hábitats Sostenibles, Arte Textil Ancestral e Ingeniería
-            </span>
           </h1>
 
-          <p className="mt-3 sm:mt-4 text-sm sm:text-base text-slate-300 font-sans max-w-2xl mx-auto leading-relaxed px-2">
-            El ecosistema empresarial liderado por el diseñador y creativo cusqueño 
-            <strong className="text-white font-semibold"> Rafael Francisco Ochoa Rodríguez</strong>, integrando más de 35 años de innovación bajo una misma premisa:
-            <span className="text-amberGold italic font-serif block sm:inline"> "Creer es crear!!!"</span>.
-          </p>
+          {/* Staggered Composition exactly as Rafo designed in his mockup */}
+          <div className="max-w-xl mx-auto space-y-2.5 sm:space-y-3 px-2">
+            
+            {/* Left: arte textil del tawantinsuyu */}
+            <div className="text-center sm:text-left sm:pl-4">
+              <span className="font-sans font-medium text-base sm:text-lg lg:text-xl text-slate-200 tracking-wide">
+                arte textil del tawantinsuyu
+              </span>
+            </div>
+            
+            {/* Center: 35 años */}
+            <div className="text-center">
+              <span className="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-forest-900/80 border border-forest-500/40 text-amberGold font-display font-bold text-sm sm:text-base tracking-widest uppercase shadow-inner">
+                <span className="w-1.5 h-1.5 rounded-full bg-amberGold animate-pulse" />
+                35 años
+              </span>
+            </div>
+
+            {/* Right: urbanismo e ingenieria sostenible */}
+            <div className="text-center sm:text-right sm:pr-4">
+              <span className="font-sans font-medium text-base sm:text-lg lg:text-xl text-slate-200 tracking-wide">
+                urbanismo e ingenieria sostenible
+              </span>
+            </div>
+
+            {/* Bottom: creer es crear !!! */}
+            <div className="pt-2 text-center">
+              <span className="text-amberGold font-serif italic text-2xl sm:text-3xl lg:text-4xl tracking-wider drop-shadow-[0_2px_12px_rgba(217,119,6,0.25)]">
+                creer es crear !!!
+              </span>
+            </div>
+
+          </div>
         </div>
 
         {/* Panoramic Banner Carousel Frame with Clean Centered Composition */}
