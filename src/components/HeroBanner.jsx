@@ -44,57 +44,53 @@ export default function HeroBanner() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto">
         
         {/* Title Header */}
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10">
+        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 font-display">
 
           {/* Central Corporate Emblem */}
-          <div className="flex justify-center mb-5 sm:mb-6">
-            <div className="relative group">
-              <div className="absolute -inset-2 bg-gradient-to-r from-amberGold/30 via-forest-500/30 to-amberGold/30 rounded-full blur-xl opacity-80 group-hover:opacity-100 transition duration-500" />
-              <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full p-1 bg-gradient-to-br from-amberGold/70 via-forest-600/50 to-white/10 shadow-2xl shadow-black border border-white/15 overflow-hidden bg-obsidian-950 flex items-center justify-center">
-                <img 
-                  src="/assets/circle_aol_emblem.webp" 
-                  alt="AOL-DOMO Logo Oficial" 
-                  className="w-full h-full object-contain rounded-full transition-transform duration-500 group-hover:scale-105"
-                  loading="eager"
-                />
-              </div>
+          <div className="flex justify-center mb-6 sm:mb-8">
+            <div className="relative w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-full shadow-2xl shadow-black overflow-hidden flex items-center justify-center">
+              <img 
+                src="/assets/circle_aol_emblem.webp" 
+                alt="AOL-DOMO Logo Oficial" 
+                className="w-full h-full object-contain rounded-full transition-transform duration-500 hover:scale-105"
+                loading="eager"
+              />
             </div>
           </div>
           
-          <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-none mb-4 sm:mb-5">
+          <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-none mb-5 sm:mb-6">
             AOL-DOMO
           </h1>
 
-          {/* Staggered Composition exactly as Rafo designed in his mockup */}
-          <div className="max-w-xl mx-auto space-y-2.5 sm:space-y-3 px-2">
+          {/* Staggered Composition in pure white with rounded typography */}
+          <div className="max-w-xl mx-auto space-y-2.5 sm:space-y-3.5 px-2">
             
             {/* Left: arte textil del tawantinsuyu */}
-            <div className="text-center sm:text-left sm:pl-4">
-              <span className="font-sans font-medium text-base sm:text-lg lg:text-xl text-slate-200 tracking-wide">
+            <div className="text-center sm:text-left sm:pl-4 md:pl-6">
+              <p className="font-display font-medium text-lg sm:text-xl lg:text-2xl text-white tracking-wide">
                 arte textil del tawantinsuyu
-              </span>
+              </p>
             </div>
             
             {/* Center: 35 años */}
             <div className="text-center">
-              <span className="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-forest-900/80 border border-forest-500/40 text-amberGold font-display font-bold text-sm sm:text-base tracking-widest uppercase shadow-inner">
-                <span className="w-1.5 h-1.5 rounded-full bg-amberGold animate-pulse" />
+              <p className="font-display font-medium text-lg sm:text-xl lg:text-2xl text-white tracking-wide">
                 35 años
-              </span>
+              </p>
             </div>
 
             {/* Right: urbanismo e ingenieria sostenible */}
-            <div className="text-center sm:text-right sm:pr-4">
-              <span className="font-sans font-medium text-base sm:text-lg lg:text-xl text-slate-200 tracking-wide">
+            <div className="text-center sm:text-right sm:pr-4 md:pr-6">
+              <p className="font-display font-medium text-lg sm:text-xl lg:text-2xl text-white tracking-wide">
                 urbanismo e ingenieria sostenible
-              </span>
+              </p>
             </div>
 
             {/* Bottom: creer es crear !!! */}
-            <div className="pt-2 text-center">
-              <span className="text-amberGold font-serif italic text-2xl sm:text-3xl lg:text-4xl tracking-wider drop-shadow-[0_2px_12px_rgba(217,119,6,0.25)]">
+            <div className="pt-1 sm:pt-2 text-center">
+              <p className="font-display font-medium text-xl sm:text-2xl lg:text-3xl text-white tracking-wide">
                 creer es crear !!!
-              </span>
+              </p>
             </div>
 
           </div>
