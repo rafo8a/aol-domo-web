@@ -44,11 +44,11 @@ export default function HeroBanner() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto">
         
         {/* Title Header */}
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 font-display">
+        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 font-['Arial',_'Helvetica',_sans-serif]">
 
-          {/* Central Corporate Emblem - 15% larger */}
+          {/* Central Corporate Emblem - +2% larger */}
           <div className="flex justify-center mb-6 sm:mb-8">
-            <div className="relative w-40 h-40 sm:w-52 sm:h-52 md:w-60 md:h-60 rounded-full shadow-2xl shadow-black overflow-hidden flex items-center justify-center">
+            <div className="relative w-[164px] h-[164px] sm:w-[212px] sm:h-[212px] md:w-[245px] md:h-[245px] rounded-full shadow-2xl shadow-black overflow-hidden flex items-center justify-center">
               <img 
                 src="/assets/circle_aol_emblem.webp" 
                 alt="AOL-DOMO Logo Oficial" 
@@ -58,39 +58,37 @@ export default function HeroBanner() {
             </div>
           </div>
           
-          <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-none mb-5 sm:mb-6">
+          <h1 className="font-['Arial',_'Helvetica',_sans-serif] font-bold text-4xl sm:text-5xl lg:text-6xl text-white tracking-normal leading-none mb-5 sm:mb-7">
             AOL-DOMO
           </h1>
 
-          {/* Staggered Composition in pure white with rounded typography */}
-          <div className="max-w-xl mx-auto space-y-2.5 sm:space-y-3.5 px-2">
+          {/* Exact layout and Arial typography matching Rafo's sketch */}
+          <div className="max-w-2xl mx-auto space-y-2 sm:space-y-3 px-4 font-['Arial',_'Helvetica',_sans-serif] text-white">
             
             {/* Left: arte textil del tawantinsuyu */}
-            <div className="text-center sm:text-left sm:pl-4 md:pl-6">
-              <p className="font-display font-medium text-lg sm:text-xl lg:text-2xl text-white tracking-wide">
+            <div className="text-center sm:text-left sm:pl-6 md:pl-12">
+              <p className="font-normal text-base sm:text-lg lg:text-xl text-white leading-relaxed">
                 arte textil del tawantinsuyu
               </p>
             </div>
             
             {/* Center: 35 años */}
             <div className="text-center">
-              <p className="font-display font-medium text-lg sm:text-xl lg:text-2xl text-white tracking-wide">
+              <p className="font-normal text-base sm:text-lg lg:text-xl text-white leading-relaxed">
                 35 años
               </p>
             </div>
 
-            {/* Right: urbanismo e ingenieria sostenible */}
-            <div className="text-center sm:text-right sm:pr-4 md:pr-6">
-              <p className="font-display font-medium text-lg sm:text-xl lg:text-2xl text-white tracking-wide">
-                urbanismo e ingenieria sostenible
-              </p>
-            </div>
-
-            {/* Bottom: creer es crear !!! */}
-            <div className="pt-1 sm:pt-2 text-center">
-              <p className="font-display font-medium text-xl sm:text-2xl lg:text-3xl text-white tracking-wide">
-                creer es crear !!!
-              </p>
+            {/* Right Group: urbanismo e ingenieria sostenible + creer es crear !!! */}
+            <div className="text-center sm:flex sm:flex-col sm:items-end sm:pr-6 md:pr-12">
+              <div className="text-center sm:text-left">
+                <p className="font-normal text-base sm:text-lg lg:text-xl text-white leading-relaxed mb-1 sm:mb-1.5">
+                  urbanismo e ingenieria sostenible
+                </p>
+                <p className="font-normal text-base sm:text-lg lg:text-xl text-white leading-relaxed">
+                  creer es crear !!!
+                </p>
+              </div>
             </div>
 
           </div>
