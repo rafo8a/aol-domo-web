@@ -63,26 +63,22 @@ export default function HeroBanner() {
             AOL-DOMO
           </h1>
 
-          {/* Exact Position of the Letters from Rafo's Sketch - Axis Aligned */}
+          {/* Exact Position of the Letters from Rafo's Sketch - Left: Arte + 35 años | Right: Urbanismo + Creer */}
           <div className="w-full max-w-3xl mx-auto px-4 font-['Arial',_'Helvetica',_sans-serif] text-white">
             
-            {/* Row 1: arte textil del tawantinsuyu (Ends at the central axis) */}
-            <div className="text-center sm:text-right sm:w-1/2 sm:pr-4 mb-2.5 sm:mb-3">
-              <p className="font-normal text-base sm:text-xl lg:text-2xl text-white whitespace-nowrap">
+            {/* LADO IZQUIERDO: arte textil del tawantinsuyu & 35 años */}
+            <div className="w-full sm:w-1/2 sm:mr-auto text-center sm:text-right sm:pr-4 md:pr-6 mb-2 sm:mb-2.5">
+              <p className="font-normal text-base sm:text-xl lg:text-2xl text-white whitespace-nowrap mb-1.5 sm:mb-2">
                 arte textil del tawantinsuyu
               </p>
-            </div>
-            
-            {/* Row 2: 35 años (Centered on the central axis) */}
-            <div className="text-center w-full mb-2.5 sm:mb-3">
               <p className="font-normal text-base sm:text-xl lg:text-2xl text-white whitespace-nowrap">
                 35 años
               </p>
             </div>
 
-            {/* Rows 3 & 4: Starts at the central axis (urbanismo + creer es crear !!!) */}
-            <div className="text-center sm:text-left sm:w-1/2 sm:ml-auto sm:pl-4">
-              <p className="font-normal text-base sm:text-xl lg:text-2xl text-white whitespace-nowrap mb-2 sm:mb-2.5">
+            {/* LADO DERECHO: urbanismo e ingenieria sostenible & creer es crear !!! */}
+            <div className="w-full sm:w-1/2 sm:ml-auto text-center sm:text-left sm:pl-4 md:pl-6">
+              <p className="font-normal text-base sm:text-xl lg:text-2xl text-white whitespace-nowrap mb-1.5 sm:mb-2">
                 urbanismo e ingenieria sostenible
               </p>
               <p className="font-normal text-base sm:text-xl lg:text-2xl text-white whitespace-nowrap">
