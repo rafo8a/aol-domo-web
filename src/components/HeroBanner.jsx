@@ -46,9 +46,9 @@ export default function HeroBanner() {
         {/* Title Header */}
         <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 font-display">
 
-          {/* Central Corporate Emblem */}
+          {/* Central Corporate Emblem - 15% larger */}
           <div className="flex justify-center mb-6 sm:mb-8">
-            <div className="relative w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-full shadow-2xl shadow-black overflow-hidden flex items-center justify-center">
+            <div className="relative w-40 h-40 sm:w-52 sm:h-52 md:w-60 md:h-60 rounded-full shadow-2xl shadow-black overflow-hidden flex items-center justify-center">
               <img 
                 src="/assets/circle_aol_emblem.webp" 
                 alt="AOL-DOMO Logo Oficial" 
